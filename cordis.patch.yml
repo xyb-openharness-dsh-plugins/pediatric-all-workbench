@@ -1,0 +1,5 @@
+- insert:
+    - id: pediatric-all-main
+      name: "@xyb-community/pediatric-all-workbench"
+      config:
+        root: !!js dshHomePath('pediatric-all')
